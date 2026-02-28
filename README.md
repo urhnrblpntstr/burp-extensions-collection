@@ -1,2 +1,2 @@
-# Burpsuite-Extender-Collection
-Some of my collection Burpsuite Extender.
+# burp-extensions-collection
+Some of my collection of Burpsuite Extensions.
